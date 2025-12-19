@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m pip install:*)",
+      "Bash(python main.py:*)",
+      "Bash(dir:*)"
+    ]
+  }
+}
